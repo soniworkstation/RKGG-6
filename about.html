@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">try {
+            try {
+                tailwind.config = {
+                    darkMode: "class",
+                    theme: {
+                        extend: {
+                            colors: {
+                                "error-container": "#ffdad6",
+                                "on-primary-fixed-variant": "#5a4400",
+                                "on-secondary-fixed-variant": "#38485d",
+                                "on-secondary-fixed": "#0b1c30",
+                                "inverse-on-surface": "#f2effc",
+                                "on-tertiary-fixed-variant": "#7b2f00",
+                                "on-primary-fixed": "#251a00",
+                                "surface-container-highest": "#e4e1ee",
+                                "on-tertiary": "#ffffff",
+                                "on-tertiary-fixed": "#351000",
+                                "tertiary-fixed-dim": "#ffb694",
+                                "secondary-fixed-dim": "#b7c8e1",
+                                error: "#ba1a1a",
+                                "outline-variant": "#d2c5ab",
+                                "outline-muted": "#C7C4D8",
+                                "on-secondary-container": "#54647a",
+                                "on-secondary": "#ffffff",
+                                "primary-container": "#ffc500",
+                                tertiary: "#9b4516",
+                                "inverse-primary": "#f7be00",
+                                "primary-fixed": "#ffdf97",
+                                "surface-bg": "#FCF8FF",
+                                "surface-tint": "#775a00",
+                                "on-tertiary-container": "#954112",
+                                "on-primary": "#ffffff",
+                                "surface-container-lowest": "#ffffff",
+                                surface: "#fcf8ff",
+                                "inverse-surface": "#302f39",
+                                "on-primary-container": "#715600",
+                                "surface-container-low": "#f5f2ff",
+                                "success-emerald": "#10B981",
+                                outline: "#80765f",
+                                background: "#fcf8ff",
+                                "surface-dim": "#dbd8e5",
+                                "secondary-fixed": "#d3e4fe",
+                                primary: "#775a00",
+                                "tertiary-fixed": "#ffdbcc",
+                                "on-surface": "#1b1b24",
+                                "on-error": "#ffffff",
+                                "surface-container": "#efecf9",
+                                "on-surface-variant": "#4e4632",
+                                "on-error-container": "#93000a",
+                                "primary-fixed-dim": "#f7be00",
+                                "surface-bright": "#fcf8ff",
+                                secondary: "#505f76",
+                                "tertiary-container": "#ffc6ad",
+                                "on-background": "#1b1b24",
+                                "secondary-container": "#d0e1fb",
+                                "surface-variant": "#e4e1ee",
+                                "surface-container-high": "#e9e6f3"
+                            },
+                            borderRadius: {
+                                DEFAULT: "0.25rem",
+                                lg: "0.5rem",
+                                xl: "0.75rem",
+                                full: "9999px"
+                            },
+                            spacing: {
+                                xl: "32px",
+                                lg: "24px",
+                                "margin-mobile": "16px",
+                                md: "16px",
+                                xs: "4px",
+                                base: "4px",
+                                "3xl": "64px",
+                                "2xl": "48px",
+                                sm: "8px",
+                                gutter: "24px",
+                                "margin-desktop": "32px",
+                                "container-max": "1440px"
+                            },
+                            fontFamily: {
+                                "headline-md": ["Geist"],
+                                "body-sm": ["Geist"],
+                                "display-lg": ["Geist"],
+                                "label-caps": ["Geist"],
+                                "body-md": ["Geist"],
+                                "title-sm": ["Geist"],
+                                "display-lg-mobile": ["Geist"],
+                                headline: ["Geist"],
+                                display: ["Geist"],
+                                body: ["Geist"],
+                                label: ["Geist"]
+                            },
+                            fontSize: {
+                                "headline-md": ["24px", { lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600" }],
+                                "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
+                                "display-lg": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "700" }],
+                                "label-caps": ["12px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "600" }],
+                                "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                                "title-sm": ["18px", { lineHeight: "28px", fontWeight: "600" }],
+                                "display-lg-mobile": ["28px", { lineHeight: "34px", letterSpacing: "-0.01em", fontWeight: "700" }]
+                            }
+                        }
+                    }
+                };
+            } catch (_e) { }
+        } catch (_e) { }</script>
+</head>
+
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+    <!-- TopNavBar -->
+    <nav
+        class="bg-surface/80 backdrop-blur-md dark:bg-surface-container-low/80 docked full-width top-0 sticky z-50 border-b border-outline-variant/30 dark:border-outline/20 shadow-sm transition-all duration-300">
+        <div class="max-w-container-max mx-auto px-margin-desktop flex items-center justify-between h-20">
+            <!-- Brand -->
+            <a aria-label="RKGG Home" class="flex items-center gap-2" href="index.html"><img
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH1aEJPIGfPvvPHTJS8r_qWE61208K4ZtrQUq90kYbk2agj0_noXl9aMPpZtWkzH9aHS-DuujCcR4tEsdr2VuJ1vCtFdTOAo3d1vmwzGCVLQTfOj30vZWnuRZ_41p_XXY-w_5COVX4yvVz_HsR8RgvrBjHSAGRUbqmPOFVEIsCvdb1EuFIoJRAwHGBo6wMQBjK2qRcsBOv6lizARwLOPYc7rxHGrMoaydcxQPSyfu9Y_sM8vDwP_I2VOjhlZYwsZn2-Ck1z-csrw"
+                    alt="RKGG Logo" class="w-32 md:w-40 h-auto object-contain"></a>
+            <!-- Navigation Links (Desktop) -->
+            <div class="hidden md:flex items-center gap-gutter"><a
+                    class="font-label-caps text-label-caps text-on-secondary-fixed-variant dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors"
+                    href="index.html">Services</a><a
+                    class="font-label-caps text-label-caps text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1"
+                    href="about.html">About Us</a></div>
+            <!-- Actions -->
+            <div class="flex items-center gap-md">
+                <a class="hidden md:flex items-center justify-center h-10 px-6 rounded font-label-caps text-label-caps hover:bg-primary/90 transition-colors bg-primary-container text-on-primary-container"
+                    href="index.html#contact">
+                    Contact
+                </a>
+                <button aria-label="Menu"
+                    class="md:hidden p-2 text-on-surface-variant hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Main Content -->
+    <main class="flex-grow flex flex-col">
+        <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-3xl w-full mt-8">
+            <div class="max-w-3xl mx-auto bg-surface border border-outline-variant/30 rounded-xl p-lg md:p-xl shadow-sm">
+                <h1 class="font-display-lg text-display-lg text-on-surface mb-6">About RKGG</h1>
+                <div class="font-body-md text-body-md text-on-surface-variant flex flex-col gap-4">
+                    <p>RKGG Bullion Spot is committed to providing professional bullion and jewellery-related services with a strong focus on quality, transparency, technology, and customer trust.</p>
+                    <p>Our services include Gold &amp; Silver Valuation, Gold &amp; Silver Purity Certification, Jewellery Repair, Jewellery Polishing, Gold &amp; Silver Melting, and Customized Gold Jewellery Manufacturing using modern machine technology.</p>
+                    <p>Our business values are built on three principles:</p>
+                    <ul class="list-disc list-inside ml-4 flex flex-col gap-2 font-title-sm text-title-sm text-on-surface">
+                        <li>Tested with Technology</li>
+                        <li>Valued with Honesty</li>
+                        <li>Delivered with Trust</li>
+                    </ul>
+                    <p>Every service is carried out with professionalism and attention to quality. The information displayed on this website is provided to help customers understand our services and business.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-[#0b1c30] text-white/70 py-xl px-margin-desktop mt-auto">
+        <div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-4 gap-xl">
+            <!-- Left Column: Brand & Socials -->
+            <div class="flex flex-col gap-md">
+                <div class="flex items-center gap-2">
+                    <span class="font-headline-md text-headline-md font-bold text-[#f7be00]">RKGG</span>
+                </div>
+                <div class="font-body-sm">
+                    <p class="text-white">Trust • Purity • Precision.</p>
+                    <p class="">Your trusted partner in precious metals wealth management.</p>
+                </div>
+            </div>
+            <!-- Middle Column 1: Quick Links -->
+            <div class="flex flex-col gap-md">
+                <h4 class="font-title-sm text-title-sm text-white">Quick Links</h4>
+                <nav class="flex flex-col gap-2 font-body-sm">
+                    <a class="hover:text-white transition-colors" href="about.html">About Us</a>
+                    <a class="hover:text-white transition-colors" href="legal.html">Privacy Policy</a>
+                    <a class="hover:text-white transition-colors" href="legal.html">Terms &amp; Conditions</a>
+                    <a class="hover:text-white transition-colors" href="legal.html">Legal &amp; Policies</a>
+                </nav>
+            </div>
+            <!-- Middle Column 2: Contact -->
+            <div class="flex flex-col gap-md">
+                <h4 class="font-title-sm text-title-sm text-white">Contact</h4>
+                <div class="flex flex-col gap-4 font-body-sm">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">call</span>
+                        <a href="tel:+917575811822" class="hover:text-white transition-colors">+91 7575 811 822</a>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="material-symbols-outlined text-sm">location_on</span>
+                        <span class="">Jani Sheri, Opp Jain Derasar,<br>Ghadiyali Pole, Vadodara - 01</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-sm">mail</span>
+                        <span class="">yourgoldmining@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Right Column: Trusted By Card & Socials -->
+            <div class="flex flex-col gap-md">
+                <div class="flex flex-col gap-2">
+                    <span class="font-label-caps text-label-caps text-white">FOLLOW US</span>
+                    <div class="flex gap-4">
+                        <a aria-label="Facebook" class="hover:opacity-80 transition-opacity" href="https://www.facebook.com/share/1FmTL7FLZH/" target="_blank"><svg
+                                class="w-6 h-6 fill-[#1877F2]" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z">
+                                </path>
+                            </svg></a>
+                        <a aria-label="Instagram" class="hover:opacity-80 transition-opacity" href="https://www.instagram.com/rkggjewelcart?igsh=Zzd2eWExeWtlYzdt" target="_blank"><svg
+                                class="w-6 h-6 fill-white" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+                                </path>
+                            </svg></a>
+                        <a aria-label="WhatsApp" class="hover:opacity-80 transition-opacity" href="#"><svg
+                                class="w-6 h-6 fill-[#25D366]" viewBox="0 0 24 24">
+                                <path
+                                    d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z">
+                                </path>
+                            </svg></a>
+                        <a aria-label="LinkedIn" class="hover:opacity-80 transition-opacity" href="https://www.linkedin.com/in/gold-mining-74172b421?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=android_app" target="_blank"><svg
+                                class="w-6 h-6 fill-[#0A66C2]" viewBox="0 0 24 24">
+                                <path class=""
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
+                                </path>
+                            </svg></a>
+                        <a aria-label="X (Twitter)" class="hover:opacity-80 transition-opacity" href="https://x.com/RKGGJEWELCART" target="_blank"><svg
+                                class="w-6 h-6 fill-white" viewBox="0 0 24 24">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z">
+                                </path>
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Bottom Row -->
+        <div
+            class="max-w-container-max mx-auto mt-xl pt-lg border-t border-white/10 flex flex-col gap-4 font-body-sm text-center md:text-left text-white/60">
+            <p>© 2026 RKGG Bullion Spot. Registered in Gujarat. All Rights Reserved. | GSTIN: 24CRDPK6618Q2Z9</p>
+            <p class="text-[10px] leading-relaxed max-w-5xl">All website content, including logos, graphics, photographs, text, certificates, and design elements, is protected by applicable intellectual property laws. Unauthorized reproduction, distribution, or commercial use without prior written permission is prohibited.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
